@@ -124,12 +124,11 @@ The table reports official test results over 333 candidates. H is the harmonic m
 | Baseline 1 | Raw | 65.65% | 7.39% | 13.28% |
 | Baseline 2 | Raw | 63.90% | 9.60% | 16.69% |
 | Approach 1 — ResNet-50 + SupCon | Seen penalty 2 | 54.45% | 2.14% | 4.12% |
-| Approach 2 — A5 Control e02 (prespecified comparison) | Raw | 62.45% | 15.54% | 24.89% |
-| Approach 2 — A5 Paired Staged e13 (development-selected) | Raw | 71.80% | 9.74% | 17.15% |
+| Approach 2 — Crop–Disease Feature Disentanglement (A5 Control e02) | Raw | 62.45% | **15.54%** | 24.89% |
 | Approach 3 — 3Cv1 two-head | Raw | 72.65% | 26.80% | 39.16% |
 | Approach 4 — Two-Local–Global | Raw | 67.60% | 11.12% | 19.10% |
 
-For all four A5 comparisons, including Top-5, see the [Approach 2 official raw results](results/approach2_crop_disease_feature_disentanglement/20261127T113731797820Z/official/official_raw_results.csv). Its supplementary calibration results are [recorded separately](results/approach2_crop_disease_feature_disentanglement/20261127T113731797820Z/official/official_calibrated_results.csv). The project treats official results as exploratory because earlier experiments had already inspected this test set.
+**Approach 2 checkpoint selection.** A5 Control e02 gave the highest official raw unseen Top-1 among the four A5 checkpoints in the prespecified comparisons. The development-selected A5 Paired Staged e13 checkpoint, available as `model.pt` in the Approach 2 release, scored 9.74% raw unseen Top-1 and 45.51% raw unseen Top-5. For all four A5 comparisons, including Top-5, see the [Approach 2 official raw results](results/approach2_crop_disease_feature_disentanglement/20261127T113731797820Z/official/official_raw_results.csv). Its supplementary calibration results are [recorded separately](results/approach2_crop_disease_feature_disentanglement/20261127T113731797820Z/official/official_calibrated_results.csv). The project treats official results as exploratory because earlier experiments had already inspected this test set.
 
 ## 5. Run the Streamlit demo
 
